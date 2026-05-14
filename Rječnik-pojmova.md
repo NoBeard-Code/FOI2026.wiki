@@ -8,6 +8,7 @@
 | Order | Narudžba | Zahtjev za nabavom artikala od dobavljača |
 | OrderItem | Stavka narudžbe | Pojedinačni artikl unutar narudžbe s količinom i cijenom |
 | Delivery Note | Otpremnica | Dokument koji prati isporuku robe iz skladišta |
+| DeliveryNoteItem| Stavka otpremnice | Pojedinačni artikl unutar otpremnice s količinom i cijenom  |
 | Stock History | Povijest zaliha | Kronološki zapis svih promjena količine određenog artikla |
 | User | Korisnik | Osoba koja pristupa sustavu s dodijeljenim korisničkim računom |
 | Role | Uloga | Skup ovlasti dodijeljen korisniku (Admin, WarehouseWorker) |
