@@ -16,7 +16,7 @@ Administrator ima puni pristup svim funkcionalnostima aplikacije. Upravlja koris
 |---------------|---------------------|-------|----------------------|
 | Ema Mučić | emucic23@foi.hr | 0016164096 | emucic23 |
 | Nina Obadić | nobadic23@foi.hr | 0016164299 | nobadic23 |
-| Domagoj Vlahek | dvlahek23@foi.hr |  | dvlahek23 |
+| Domagoj Vlahek | dvlahek23@foi.hr | 0016165366 | dvlahek23 |
 | Sara Krišto | skristo22@foi.hr |  |  skristo22 |
 
 ## Funkcionalni zahtjevi
